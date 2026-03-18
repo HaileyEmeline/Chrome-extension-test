@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Password Requirements",
+  "version": "1.0.0",
+  "description": "An extension that tests the password requirements for permitted websites",
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions":  [
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ]
+}
